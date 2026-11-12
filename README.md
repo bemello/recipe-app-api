@@ -1,2 +1,2 @@
-# DockerRestDjango
+# Recipe Hub
 Recipe API project
